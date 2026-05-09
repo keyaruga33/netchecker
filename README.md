@@ -44,7 +44,7 @@ netchecker
 اگه Go رو سیستمت داری (version 1.21 به بالا):
 
 ```bash
-git clone https://github.com/keyyaru99/netchecker.git
+git clone https://github.com/keyaruga99/netchecker.git
 cd netchecker
 go mod tidy
 go build -o build/netchecker ./cmd/netchecker/
